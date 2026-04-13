@@ -567,6 +567,6 @@
         document.getElementById('result-desc').innerText = finalCharacter.desc;
     }
 </script>
-
+<script type="module" src="/index.tsx"></script>
 </body>
 </html>
